@@ -3,19 +3,23 @@ package produtos.entity;
 import java.util.HashMap;
 import java.util.Map;
 
+//Classe Filha que herda da classe mãe os atributos e parametros
 public class ListaProdutos extends Produtos {
 
-
+    //Construtor que recebe os valores definido pelo usuario e que referencia os atributos da classe mãe
     public ListaProdutos(String nome, Double preco) {
         super(nome, preco);
     }
 
+    //Construtor utilizado apenas para instanciar a classe entidade na classe principal
     public ListaProdutos(){
         super();
-
     }
 
+    //Função que possui a collection com os produtos disponiveis
     public Map<String, Double> ListaProdutos() {
+
+        //Collection Produtos com o nome dos produtos como chave e os preços como os valores
         Map<String, Double> Produtos = new HashMap();
 
         Produtos.put("TV Samsung 50 Polegadas", 3400.00);
@@ -44,6 +48,7 @@ public class ListaProdutos extends Produtos {
         return Produtos;
     }
 
+    //Sobreescrita que exibe todos os valores dentro da collection
     @Override
     public void exibirListaProdutos() {
 
